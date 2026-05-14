@@ -1,0 +1,37 @@
+\title{Shell\\[0.2cm]}
+% He agrupado los nombres con un espaciado menor para que quepan los seis
+\author{
+	Benjamin Gomez\\[0.05cm] 
+	Bastian Mejias\\[0.05cm]
+	Patricio Hernandez\\[0.05cm]
+	Camila Ramirez
+}
+\date{Mayo 2026}
+
+\begin{titlepage}
+	\addtocounter{page}{-1} 
+	\makeatletter
+	\thispagestyle{plain}
+	
+	\begin{picture}(0,0)
+		\put(-102,-80){\includegraphics[width=21.8cm]{Portadas/imagenes/encabezado.png}}
+	\end{picture}
+	
+	\begin{flushright} 
+		\vspace*{\fill} 
+		{\textcolor{titlecolor}{\LARGE\bfseries\MakeUppercase{
+					\\[2cm] % Reducido de 3cm a 2cm para dar espacio a los nombres
+					\@title}}}
+		\vspace*{\fill} 
+		
+		{\textcolor{titlecolor}{\large\bfseries\textsc{
+					\@author
+		}}} \\[0.8cm] 
+		
+		{\textcolor{titlecolor}{\bfseries\textsc{
+					Direccíon y Control Organizacional\\[0.2cm] 
+					\@date
+		}}}
+		
+	\end{flushright}
+\end{titlepage}

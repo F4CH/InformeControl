@@ -1,0 +1,32 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Índice General\vspace {-0.5cm}}{\es@scroman {i}}{}%
+\contentsline {chapter}{Lista de Figuras\vspace {-0.5cm}}{\es@scroman {iii}}{}%
+\contentsline {chapter}{\numberline {1}Introducción}{1}{}%
+\contentsline {chapter}{\numberline {2}Descripción general de la empresa}{2}{}%
+\contentsline {section}{\numberline {2.1}Historia de Shell}{2}{}%
+\contentsline {section}{\numberline {2.2}Misión, visión y valores}{2}{}%
+\contentsline {section}{\numberline {2.3}Localización}{2}{}%
+\contentsline {section}{\numberline {2.4}Descripción de productos y servicios}{2}{}%
+\contentsline {section}{\numberline {2.5}Clientes}{3}{}%
+\contentsline {section}{\numberline {2.6}Proveedores}{3}{}%
+\contentsline {section}{\numberline {2.7}Competidores}{3}{}%
+\contentsline {chapter}{\numberline {3}Análisis del sector}{4}{}%
+\contentsline {section}{\numberline {3.1}Sector energético y de combustibles}{4}{}%
+\contentsline {section}{\numberline {3.2}Características del mercado chileno}{4}{}%
+\contentsline {section}{\numberline {3.3}Tendencias del sector}{4}{}%
+\contentsline {section}{\numberline {3.4}Oportunidades y amenazas}{5}{}%
+\contentsline {chapter}{\numberline {4}Análisis financiero general}{6}{}%
+\contentsline {section}{\numberline {4.1}Shell en el mercado financiero}{6}{}%
+\contentsline {section}{\numberline {4.2}Factores que influyen en los resultados}{6}{}%
+\contentsline {section}{\numberline {4.3}Costos principales}{6}{}%
+\contentsline {section}{\numberline {4.4}Riesgos financieros}{7}{}%
+\contentsline {chapter}{\numberline {5}Fortalezas y brechas de mejora}{8}{}%
+\contentsline {section}{\numberline {5.1}Fortalezas}{8}{}%
+\contentsline {subsection}{\numberline {5.1.1}Fortaleza 1: Marca global reconocida}{8}{}%
+\contentsline {subsection}{\numberline {5.1.2}Fortaleza 2: Diversificación de productos y servicios}{8}{}%
+\contentsline {subsection}{\numberline {5.1.3}Fortaleza 3: Experiencia operacional y red de servicios}{8}{}%
+\contentsline {section}{\numberline {5.2}Brechas de mejora}{8}{}%
+\contentsline {subsection}{\numberline {5.2.1}Brecha 1: Dependencia del negocio de combustibles fósiles}{8}{}%
+\contentsline {subsection}{\numberline {5.2.2}Brecha 2: Fortalecimiento de la experiencia digital y fidelización}{9}{}%
+\contentsline {section}{\numberline {5.3}Tabla resumen}{10}{}%
+\contentsline {chapter}{\numberline {6}Conclusión}{11}{}%

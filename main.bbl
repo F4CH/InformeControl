@@ -1,0 +1,228 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated as
+% required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+\datalist[entry]{nyt/global//global/global/global}
+  \entry{enap_precios}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=E}{%
+         family={{Empresa Nacional del Petróleo}},
+         familyi={E\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{E1}
+    \strng{fullhash}{E1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2026}
+    \field{labeldatesource}{}
+    \field{sortinit}{E}
+    \field{sortinithash}{E}
+    \field{title}{Estructura de precios}
+    \verb{url}
+    \verb https://www.enap.cl/estructura-de-precios
+    \endverb
+    \field{year}{2026}
+    \field{urlday}{14}
+    \field{urlmonth}{05}
+    \field{urlyear}{2026}
+  \endentry
+
+  \entry{enex_historia}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=E}{%
+         family={{Enex S.A.}},
+         familyi={E\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{E2}
+    \strng{fullhash}{E2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2026}
+    \field{labeldatesource}{}
+    \field{sortinit}{E}
+    \field{sortinithash}{E}
+    \field{title}{Nuestra Historia}
+    \verb{url}
+    \verb https://www.enex.cl/nuestra-historia/
+    \endverb
+    \field{year}{2026}
+    \field{urlday}{14}
+    \field{urlmonth}{05}
+    \field{urlyear}{2026}
+  \endentry
+
+  \entry{shell_chile}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=S}{%
+         family={{Shell Chile}},
+         familyi={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{S1}
+    \strng{fullhash}{S1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2026}
+    \field{extradate}{1}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{title}{Shell Chile}
+    \verb{url}
+    \verb https://www.shell.cl/
+    \endverb
+    \field{year}{2026}
+    \field{urlday}{14}
+    \field{urlmonth}{05}
+    \field{urlyear}{2026}
+  \endentry
+
+  \entry{shell_chile_industriales}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=S}{%
+         family={{Shell Chile}},
+         familyi={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{S1}
+    \strng{fullhash}{S1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2026}
+    \field{extradate}{2}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{title}{Soluciones Industriales}
+    \verb{url}
+    \verb https://www.shell.cl/productos-y-soluciones-industriales/soluciones-i
+    \verb ndustriales.html
+    \endverb
+    \field{year}{2026}
+    \field{urlday}{14}
+    \field{urlmonth}{05}
+    \field{urlyear}{2026}
+  \endentry
+
+  \entry{shell_who_we_are}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=S}{%
+         family={{Shell plc}},
+         familyi={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{S2}
+    \strng{fullhash}{S2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2025}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{title}{Who we are}
+    \verb{url}
+    \verb https://www.shell.com/who-we-are.html
+    \endverb
+    \field{year}{2025}
+    \field{urlday}{14}
+    \field{urlmonth}{05}
+    \field{urlyear}{2026}
+  \endentry
+
+  \entry{shell_annual_report_2025}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=S}{%
+         family={{Shell plc}},
+         familyi={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{S2}
+    \strng{fullhash}{S2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2026}
+    \field{extradate}{1}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{title}{Annual Report and Accounts 2025}
+    \verb{url}
+    \verb https://www.shell.com/investors/results-and-reporting/annual-report.h
+    \verb tml
+    \endverb
+    \field{year}{2026}
+    \field{urlday}{14}
+    \field{urlmonth}{05}
+    \field{urlyear}{2026}
+  \endentry
+
+  \entry{shell_values}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=S}{%
+         family={{Shell plc}},
+         familyi={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{S2}
+    \strng{fullhash}{S2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2026}
+    \field{extradate}{2}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{title}{Our values}
+    \verb{url}
+    \verb https://www.shell.com/who-we-are/our-values.html
+    \endverb
+    \field{year}{2026}
+    \field{urlday}{14}
+    \field{urlmonth}{05}
+    \field{urlyear}{2026}
+  \endentry
+
+  \entry{shell_share_prices}{online}{}{}
+    \name{author}{1}{}{%
+      {{hash=S}{%
+         family={{Shell plc}},
+         familyi={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{S2}
+    \strng{fullhash}{S2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2026}
+    \field{extradate}{3}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{title}{Share prices}
+    \verb{url}
+    \verb https://www.shell.com/investors/information-for-shareholders/share-pr
+    \verb ices.html
+    \endverb
+    \field{year}{2026}
+    \field{urlday}{14}
+    \field{urlmonth}{05}
+    \field{urlyear}{2026}
+  \endentry
+\enddatalist
+\endinput
